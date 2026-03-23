@@ -1,0 +1,59 @@
+
+body{
+    background: linear-gradient(to right, #eef2f7, #f8f9fa);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-bottom: 20px;;
+}
+
+h2 {
+    margin-top: 15px;   
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #333;
+    }
+
+.btn {
+        border-radius: 999px;
+        padding: 6px 16px;
+    }
+
+.btn-primary {
+        background-color: #4a90e2;
+        border: none;
+    }
+
+.btn-primary:hover {
+        background-color: #357abd;
+    }
+
+ .form-group {
+    margin-bottom: 1rem;
+}
+
+
+
+.form-group input:focus {
+    border-color: blue;
+    outline: none;
+    background-color: #f4eeff;
+}
+
+.form-group label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+
+
+.errors input,
+.errors select,
+.errors textarea {
+    border: 2px solid red !important;
+    background-color: #FDE3E3 !important;
+}
+
+.errors label {
+    color: red;
+}
+

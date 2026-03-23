@@ -17,7 +17,7 @@ class SessionForm(forms.ModelForm):
         fields = '__all__'
         exclude = ['attendee']
         labels = {
-            "sessionName": "Session Name"
+            "sessionName": "Session Time"
         }
 
 

@@ -1,0 +1,12 @@
+{% extends "UserForm/base.html" %}
+
+{% block header %}
+Thank you!
+{% endblock %}
+
+ {% block content %}
+ <p>Your response has been recorded!</p>
+
+ <a href = "{% url 'form' %}" class = "btn btn-primary">Enter another Attendee</a>
+ <a href = "{% url 'list' %}" class = "btn btn-primary">View List</a>
+{% endblock %}

@@ -1,0 +1,14 @@
+{% extends "UserForm/base.html" %}
+
+{% block header %}
+Sessions
+{% endblock %}
+
+ {% block content %}
+ <form method = "POST">
+    {% csrf_token %}
+ {{form}}
+
+ <button type = "submit" class="btn btn-primary">Next</button>
+ </form>
+{% endblock %}

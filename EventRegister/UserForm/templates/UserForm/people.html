@@ -1,0 +1,41 @@
+{% extends "UserForm/base.html" %}
+
+{% block header %} Participants 
+{% endblock %}
+
+{% block content %}
+<hr>
+{% for person in people %}
+    <h3>{{person.name}}</h3>
+    <p>Email: {{person.email}}</p>
+    <p>Phone: {{person.phoneNum}}</p>
+    <br>
+    <p><strong>Session:</strong></p>
+    <p>{{person.session.sessionName}}</p>
+
+    <p><strong>Food Preferences</strong></p>
+        <p>{{person.food.preferences}}</p>
+       
+
+    <p><strong>Food Restrictions</strong></p>
+        <p>{{person.food.restrictions}}</p>
+      
+    
+    
+
+
+    
+
+
+
+<a href = "/edit/{{person.id}}" class = "btn btn-secondary">Edit</a>
+<a href = "/delete/{{person.id}}" class = "btn btn-danger">Delete</a>
+<hr>
+
+{% endfor %}
+<br><br>
+
+<a href = "{% url 'form' %} " class = "btn btn-primary"> Add another Attendee</a>
+
+{% endblock %}
+
